@@ -1,8 +1,8 @@
 # Praktikum 10: PHP OOP dan Framework Modular - Lab10Web
 
-Nama : Raihan Arrasyid Monadika  
-NIM : 312510206  
-Kelas : I251B  
+Nama : Fadli Mabrur Nahari  
+NIM : 312510294  
+Kelas : I251A
 Mata Kuliah : Pemrograman Web
 
 ## Latihan 1: Class dan Object
