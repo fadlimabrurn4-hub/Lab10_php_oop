@@ -9,8 +9,8 @@ Mata Kuliah : Pemrograman Web
 
 Dibuat class `Mahasiswa` dengan property `nim`, `nama`, dan `programStudi` (semuanya `private`). Constructor mengisi ketiga property, method `tampilkanData()` menampilkan data, dan `ubahProgramStudi()` mengubah program studi. Dibuat tiga object (Andi, Budi, Citra), lalu program studi object pertama diubah. Hasilnya hanya data Andi yang berubah, sedangkan Budi dan Citra tetap. Ini membuktikan bahwa setiap object bersifat independen.
 
-<img src="screenshot/kode1.png">  
-<img src="screenshot/hasil1.png">  
+<img src="Foto/Kode1.png">  
+<img src="Foto/Hasil1.png">  
 
 ## Latihan 2: Pengembangan Form
 
@@ -23,13 +23,13 @@ Class `Form` dikembangkan dari modul. Method `addField($name, $label, $type, $op
 
 Pengujian memakai data Raihan, tanggal lahir 10 November 2026, laki-laki, agama Islam, hobi Membaca dan Coding, serta alamat Perumahan Sukaraya. Semua nilai, termasuk dua hobi sekaligus, tampil di halaman hasil.
 
-<img src="screenshot/kode2.png">  
-<img src="screenshot/kode2lanjutan.png">  
-<img src="screenshot/kode2lanjutan1.png">  
-<img src="screenshot/kode2lanjutan2.png">  
-<img src="screenshot/kode2lanjutan3.png">  
-<img src="screenshot/hasil2.png">  
-<img src="screenshot/hasil2lanjutan.png">  
+<img src="Foto/Kode2.png">  
+<img src="Foto/Kode2L.png">  
+<img src="Foto/Kode2L1.png">  
+<img src="Foto/Kode2L2.png">  
+<img src="Foto/Kode2L3.png">  
+<img src="Foto/Hasil2.png">  
+<img src="Foto/Hasil2L.png">  
 
 ## Latihan 3: Class Database
 
@@ -47,15 +47,14 @@ Halaman `index.php` memuat class, memvalidasi input (nama wajib, email valid), l
 
 **Mengapa input tidak boleh langsung digabungkan ke string SQL?** Karena nilai input bisa berisi potongan perintah SQL yang mengubah maksud query (*SQL injection*). Pada *prepared statement*, perintah SQL dan nilainya dikirim terpisah (`?` dan `bind_param`), sehingga nilai selalu diproses sebagai data.
 
-<img src="screenshot/kode3.png">  
-<img src="screenshot/kode3lanjutan.png">  
-<img src="screenshot/kode3lanjutan1.png">  
-<img src="screenshot/kode3lanjutan2.png">  
-<img src="screenshot/kode3lanjutan3.png">  
-<img src="screenshot/hasil3.png">  
-<img src="screenshot/hasil3lanjutan.png">  
-<img src="screenshot/hasil3lanjutan1.png">  
-<img src="screenshot/hasil3lanjutan2.png">  
+<img src="Foto/Kode3.png">  
+<img src="Foto/Kode3L.png">  
+<img src="Foto/Kode3L1.png">  
+<img src="Foto/Kode3l2.png">   
+<img src="Foto/cmd.png">  
+<img src="Foto/Hasil3.png">  
+<img src="Foto/Hasil3L.png">  
+<img src="Foto/Hasil3L1.png">  
 
 ## Tugas Integrasi Utama
 
@@ -109,65 +108,65 @@ Hasil pengujian CRUD:
 | Update | Barang **TV Sharp** diubah namanya menjadi **TV CooCaa** |
 | Delete | Muncul konfirmasi "Yakin ingin menghapus data ini?", lalu **PC Asus** hilang dari daftar |
 
-<img src="screenshot/kode4.png">  
-<img src="screenshot/kode4lanjutan.png">  
-<img src="screenshot/kode4lanjutan1.png">  
-<img src="screenshot/kode4lanjutan2.png">  
-<img src="screenshot/kode4lanjutan3.png">  
-<img src="screenshot/kode4lanjutan4.png">  
-<img src="screenshot/kode4lanjutan5.png">  
-<img src="screenshot/kode4lanjutan6.png">  
-<img src="screenshot/kode4lanjutan7.png">  
-<img src="screenshot/kode4lanjutan8.png">  
-<img src="screenshot/kode4lanjutan9.png">  
-<img src="screenshot/kode4lanjutan10.png">  
-<img src="screenshot/kode4lanjutan11.png">  
-<img src="screenshot/kode4lanjtuan12.png">  
-<img src="screenshot/hasil4.png">  
-<img src="screenshot/hasil4lanjutan.png">  
-<img src="screenshot/hasil4lanjutan1.png">  
-<img src="screenshot/hasil4lanjutan2.png">  
-<img src="screenshot/hasil4lanjutan3.png">  
-<img src="screenshot/hasil4lanjutan4.png">  
-<img src="screenshot/hasil4lanjutan5.png">  
-<img src="screenshot/hasil4lanjutan6.png">  
+<img src="Foto/Kode4.png">  
+<img src="Foto/Kode4L.png">  
+<img src="Foto/Kode4L1.png">  
+<img src="Foto/Kode4L2.png">  
+<img src="Foto/Kode4l3.png">  
+<img src="Foto/Kode4L4.png">  
+<img src="Foto/Kode4L5.png">  
+<img src="Foto/Kode4L6.png">  
+<img src="Foto/Kode4L7.png">  
+<img src="Foto/Kode4L8.png">  
+<img src="Foto/Kode4L9.png">  
+<img src="Foto/Kode4L10.png">  
+<img src="Foto/Kode4L11.png">   
+<img src="Foto/Hasil4.png">  
+<img src="Foto/Hasil4L.png">  
+<img src="Foto/Hasil4L1.png">  
+<img src="Foto/Hasil4l2.png">  
+<img src="Foto/Hasil4L3.png">  
+<img src="Foto/Hasil4L4.png">  
+<img src="Foto/Hasil4L5.png">  
+<img src="Foto/Hasil4L6.png">  
 
 ## Latihan Pengayaan
 
 ### A. Pengembangan Class (Class Produk)
 Dibuat class `Produk` dengan property `kode`, `nama`, `harga`, dan `stok` yang semuanya `private`, sehingga perubahan hanya bisa dilakukan lewat method `ubahHarga()` dan `tambahStok()`. Pengujian: produk BRG001 (Keyboard, Rp 150.000, stok 10) diubah menjadi harga Rp 175.000 dan stok 15 setelah ditambah 5.
 
-<img src="screenshot/kode5.png">  
-<img src="screenshot/hasil5.png">  
+<img src="Foto/Kode5.png">  
+<img src="Foto/Hasil5.png">  
 
 ### B. Form Dinamis (Form Artikel)
 Form artikel dibuat dengan class `Form` berisi judul, kategori, status (Draft atau Terbit), tag, dan isi. Validasi server-side memastikan judul, kategori, dan isi wajib diisi. Jika kosong, muncul pesan kesalahan, dan data yang sudah diketik tetap tampil karena nilainya diteruskan kembali ke form. Jika valid, muncul pesan "Data artikel valid dan siap diproses."
 
-<img src="screenshot/kode6.png">  
-<img src="screenshot/kode6lanjutan.png">  
-<img src="screenshot/kode6lanjutan1.png">  
-<img src="screenshot/kode6lanjutan2.png">  
-<img src="screenshot/hasil6.png">  
-<img src="screenshot/hasil6lanjutan.png">  
+<img src="Foto/Kode6.png">  
+<img src="Foto/Kode6L.png">  
+<img src="Foto/Kode6L1.png">  
+<img src="Foto/Kode6l2.png">  
+<img src="Foto/Hasil6.png">  
+<img src="Foto/Hasil6L.png">  
+<img src="Foto/Hasil6L1.png">
 
 ### C. Database (Class DatabaseArtikel)
 Dibuat class `DatabaseArtikel` dengan method `getAllArtikel()`, `insertArtikel()`, `updateArtikel()`, dan `deleteArtikel()`. Operasi yang menerima input memakai *prepared statement*. Pada pengujian, artikel "Pemrograman Web" disimpan ("Artikel berhasil disimpan") dan muncul di daftar artikel.
 
-<img src="screenshot/kode7.png">  
-<img src="screenshot/kode7lanjutan.png">  
-<img src="screenshot/kode7lanjutan1.png">  
-<img src="screenshot/hasil7.png">  
-<img src="screenshot/hasil7lanjutan.png">  
+<img src="Foto/Kode7.png">  
+<img src="Foto/Kode7L.png">  
+<img src="Foto/Kode7L1.png">  
+<img src="Foto/Hasil7.png">  
+<img src="Foto/Hasil7L.png">  
 
 ### D. Routing dan Template (Modul Kategori)
 Dibuat modul `kategori` dengan halaman `index`, `tambah`, dan `ubah` yang diakses lewat `PATH_INFO` dan `.htaccess`. Rute didaftarkan pada whitelist (`kategori/index`, `kategori/tambah`, `kategori/ubah`), dan rute yang tidak terdaftar menghasilkan 404. Menu Daftar Kategori dan Tambah Kategori ditampilkan sebagai navigasi di bagian atas halaman.
 
-<img src="screenshot/kode8.png">  
-<img src="screenshot/kode8lanjutan.png">  
-<img src="screenshot/kode8lanjutan1.png">  
-<img src="screenshot/kode8lanjutan2.png">  
-<img src="screenshot/hasil9.png">  
-<img src="screenshot/hasil9lanjutan.png">  
+<img src="Foto/Kode8.png">  
+<img src="Foto/Kode8L.png">  
+<img src="Foto/Kode8L1.png">  
+<img src="Foto/Kode8l2.png">  
+<img src="Foto/Hasil8.png">  
+<img src="Foto/Hasil8L.png">  
 
 ## Pertanyaan Pemahaman
 
