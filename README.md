@@ -34,7 +34,7 @@ Password asli tidak dicantumkan. Di database, password hanya tersimpan sebagai h
 
 | Email | Role | Kegunaan |
 |-------|------|----------|
-| `fadli@gmail.com` | user | Menguji registrasi, login, dashboard, dan akses ditolak (403) |
+| `fadlimabrurn@gmail.com` | user | Menguji registrasi, login, dashboard, dan akses ditolak (403) |
 | `admin@gmail.com` | admin | Menguji akses halaman admin |
 
 ## Struktur Direktori
@@ -110,32 +110,32 @@ Pada tabel `users` di MariaDB, kolom `password_hash` berisi hash berawalan `$2y$
 ### 3. Login
 Login (`auth/login`) mencari akun berdasarkan email dengan `findUserByEmail()`, lalu memeriksa password dengan `password_verify()`. Jika cocok, `session_regenerate_id(true)` dipanggil, data `id`, `nama`, `email`, dan `role` disimpan ke `$_SESSION["user"]` (tanpa password atau hash), lalu pengguna diarahkan ke dashboard. Jika gagal, tampil pesan umum "Email atau password tidak sesuai." agar tidak membocorkan apakah email terdaftar.
 
-<img src="screenshot/hasil5.png">  
+<img src="Foto/hasil5.png">  
 
 ### 4. Dashboard Terproteksi
 Dashboard menampilkan nama, email, dan role pengguna dari session, dengan seluruh nilai di-*escape* memakai `htmlspecialchars()`. Menu pada sidebar berubah menjadi Dashboard, Daftar Artikel, Tambah Artikel, dan Logout.
 
-<img src="screenshot/hasil6.png">  
+<img src="Foto/hasil6.png">  
 
 ### 5. Logout
 Logout mengosongkan `$_SESSION`, menghapus cookie session, memanggil `session_destroy()`, lalu mengarahkan pengguna ke halaman login.
 
-<img src="screenshot/hasil7.png">  
+<img src="Foto/hasil7.png">  
 
 ### 6. Akses Dashboard Tanpa Login
 Setelah logout, alamat `dashboard/index` dibuka langsung lewat address bar. Karena route ini ada di `$protectedRoutes`, `Auth::requireLogin()` mengalihkan pengguna ke halaman login.
 
-<img src="screenshot/hasil8.png">  
-<img src="screenshot/hasil9.png">  
+<img src="Foto/hasil8.png">  
+<img src="Foto/hasil9.png">  
 
 ### 7. Pengujian Role
 Halaman `admin/kelola` dibuka oleh akun dengan role `user` dan ditolak dengan status **403** ("403 - Anda tidak memiliki hak akses."). Setelah login memakai akun dengan role `admin`, halaman yang sama dapat dibuka dan menampilkan "Halaman Admin".
 
-<img src="screenshot/hasil10.png">  
-<img src="screenshot/hasil11.png">  
-<img src="screenshot/hasil12.png">  
-<img src="screenshot/hasil13.png">  
-<img src="screenshot/hasil14.png">  
+<img src="Foto/hasil10.png">  
+<img src="Foto/hasil11.png">  
+<img src="Foto/hasil12.png">  
+<img src="Foto/hasil13.png">  
+<img src="Foto/hasil13.png">  
 
 ## Pengujian dan Skenario Praktikum
 
