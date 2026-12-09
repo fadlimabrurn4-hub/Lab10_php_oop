@@ -1,10 +1,8 @@
 # Praktikum 11: Autentikasi dan Manajemen Sesi PHP - Lab10Web
 
-Nama : Fadli Mabrur Nahari  
+Nama : Fadli Mabrur Nahari
 NIM : 312510294  
-Kelas : I251B  
-Program Studi : S1 Teknik Informatika  
-Mata Kuliah : Pemrograman Web
+Kelas : I251A  
 
 Tabel `users` dari Praktikum 10 diperluas dengan kolom `password_hash` dan `role`:
 
@@ -36,7 +34,7 @@ Password asli tidak dicantumkan. Di database, password hanya tersimpan sebagai h
 
 | Email | Role | Kegunaan |
 |-------|------|----------|
-| `raihandika011@gmail.com` | user | Menguji registrasi, login, dashboard, dan akses ditolak (403) |
+| `fadli@gmail.com` | user | Menguji registrasi, login, dashboard, dan akses ditolak (403) |
 | `admin@gmail.com` | admin | Menguji akses halaman admin |
 
 ## Struktur Direktori
@@ -65,7 +63,7 @@ Lab10Web/
 └── screenshot/
 ```
 
-<img src="screenshot/hasil1.png">  
+<img src="Foto/hasil1.png">  
 
 ## Perubahan pada Base Project
 
@@ -101,13 +99,13 @@ URL berbentuk `http://localhost/Lab10Web/<modul>/<halaman>`.
 ### 1. Registrasi Pengguna
 Form registrasi (`auth/register`) menerima nama, email, password, dan konfirmasi password. Validasi dilakukan di server: nama dan email valid wajib diisi, password minimal 8 karakter, konfirmasi harus sama, dan email tidak boleh sudah terdaftar. Jika valid, password di-hash dengan `password_hash($password, PASSWORD_DEFAULT)` lalu disimpan dengan role `user`.
 
-<img src="screenshot/hasil2.png">  
-<img src="screenshot/hasil3.png">  
+<img src="Foto/hasil2.png">  
+<img src="Foto/hasil3.png">  
 
 ### 2. Hash Password di Database
 Pada tabel `users` di MariaDB, kolom `password_hash` berisi hash berawalan `$2y$10$`, bukan password asli. Kolom `role` berisi `user` untuk akun biasa dan `admin` untuk akun admin.
 
-<img src="screenshot/hasil4.png">  
+<img src="Foto/hasil4.png">  
 
 ### 3. Login
 Login (`auth/login`) mencari akun berdasarkan email dengan `findUserByEmail()`, lalu memeriksa password dengan `password_verify()`. Jika cocok, `session_regenerate_id(true)` dipanggil, data `id`, `nama`, `email`, dan `role` disimpan ke `$_SESSION["user"]` (tanpa password atau hash), lalu pengguna diarahkan ke dashboard. Jika gagal, tampil pesan umum "Email atau password tidak sesuai." agar tidak membocorkan apakah email terdaftar.
